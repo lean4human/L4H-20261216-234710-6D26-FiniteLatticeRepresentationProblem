@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234710-6D26-FiniteLatticeRepresentationProblem",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "333f2a3f89a5486a219f88bf7cace6f52ffcc854dd3d1cd67f1add9d22f01c82",
+      "source": {
+        "revision": "5725a447f03ea345985bac303473eee87519d6fe",
+        "path": "README.md",
+        "sha256": "4728e402406e5a0171496904b3838d5699176a473ccbf4c3123b93f7db7e66f9",
+        "authors": [
+          "Péter Pál Pálfy",
+          "Pavel Pudlák"
+        ],
+        "locator": "Section 1.3, printed page 9, Theorem 1.3.5 and the paragraph ending “as an interval in its lattice of subgroups”.",
+        "prior_credit": "Péter Pál Pálfy and Pavel Pudlák proved the equivalence of the two universal assertions in the cited 1980 paper. William J. DeMeo restates the equivalence as Theorem 5.2.1. Péter Pál Pálfy 与 Pavel Pudlák 在所引 1980 年论文中证明两个全称命题等价。William J. DeMeo 在定理 5.2.1 中重述该等价关系。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Is every nonempty finite lattice $L$ isomorphic to the congruence lattice $\\operatorname{Con}(A)$ of some finite algebra $A$?\n\nPálfy and Pudlák proved that this universal assertion is equivalent to the following one. For every nonempty finite lattice $L$, there exist a finite group $G$ and subgroups $H \\le K$ of $G$ such that $L$ is order-isomorphic to the full closed interval\n$$\n[H,K] = \\{M \\le G \\mid H \\le M \\le K\\}\n$$\nwith the inclusion order. The Lean target expresses this second universal assertion.",
+          "title": "Finite lattice representation problem",
+          "value": "The subgroup-interval formulation gives the classical universal question a short Mathlib target. An order isomorphism accounts for every subgroup between the two endpoints, so a proof or disproof answers the finite congruence-lattice representation question."
+        },
+        "zh": {
+          "statement": "每个非空有限格 $L$ 是否都同构于某个有限代数 $A$ 的同余格 $\\operatorname{Con}(A)$？\n\nPálfy 和 Pudlák 证明，这个全称命题等价于下面的全称命题。对每个非空有限格 $L$，存在有限群 $G$ 及其子群 $H \\le K$，使 $L$ 与整个闭区间\n$$\n[H,K] = \\{M \\le G \\mid H \\le M \\le K\\}\n$$\n按包含关系排序后序同构。Lean 目标表达的是后一全称命题。",
+          "title": "有限格表示问题",
+          "value": "子群区间表述让这个经典的全称问题可以用简短的 Mathlib 命题表达。序同构覆盖两个端点间的每个子群，因此证明或否证该命题都能回答有限格的同余格表示问题。"
+        }
+      }
+    }
+  }
 }
